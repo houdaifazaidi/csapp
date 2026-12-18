@@ -8,8 +8,13 @@ hello.c -> **pre-processor** -> hello.i -> **compiler** -> hello.s -> **Assemble
 - _**Program Counter (PC):**_ a word-sized storage device (register), it contains the address of some machine-language instruction in *main memory*.
 - _**Register File:**_ a storage device that consists of a collection of word-size registers, each with its own unique name.
 - _**arithmetic logic unit (ALU):**_ computes *new* data and address values.
-### **CPU operations:**
+### **CPU operations**
 - _**Load:**_ Copy a *byte* or a *word* from main memory into a register, *overwriting* the previous contents of the register.
 - _**Store:**_ Copy a *byte* or a *word* from from a register to a location in main memory, *overwriting* the previous contents of that location.
 - _**Operate:**_ Copy the contents of *two registers* to the *ALU*, perform an arithmetic operation and store the result in a register, *overwriting* the previous contents of that register.
 - _**Jump:**_ Extract a *word* from the instruction itself and copy that word into the *program counter (PC)*, overwriting the previous value of the *PC*.
+### **Cache Memory**
+Cache memory is a memory in the processor. it can usually store less bytes (tens of thousands for L1 cache, and hundred of thousands to millions for L2 cache) than the main memory (billions of bytes), and more bytes than a register (few hundreds of bytes). It can be accessed faster than the main memory, but slower than a register.
+
+### **The Operating System manages the Hardware**
+The operating system is a software that manages the interactions between the application program and hardware. It has two primary purposes, (1) protecting the hardware from misuse by the application programs, (2) using the following abstractions (*files* -> I/O devices, *virtual memory* -> main memory and I/O devices, and *processes* -> processor, main memory, and I/O devices) to simplify manipulating complicated hardware devices.
