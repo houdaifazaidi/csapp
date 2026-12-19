@@ -15,6 +15,9 @@ hello.c -> **pre-processor** -> hello.i -> **compiler** -> hello.s -> **Assemble
 - _**Jump:**_ Extract a *word* from the instruction itself and copy that word into the *program counter (PC)*, overwriting the previous value of the *PC*.
 ### **Cache Memory**
 Cache memory is a memory in the processor. it can usually store less bytes (tens of thousands for L1 cache, and hundred of thousands to millions for L2 cache) than the main memory (billions of bytes), and more bytes than a register (few hundreds of bytes). It can be accessed faster than the main memory, but slower than a register.
-
 ### **The Operating System manages the Hardware**
 The operating system is a software that manages the interactions between the application program and hardware. It has two primary purposes, (1) protecting the hardware from misuse by the application programs, (2) using the following abstractions (*files* -> I/O devices, *virtual memory* -> main memory and I/O devices, and *processes* -> processor, main memory, and I/O devices) to simplify manipulating complicated hardware devices.
+### **Processes**
+A *process* is an operating system's abstraction of a _**running program**_. Multiple processes can run concurrently at the same system, and this can be done by having the processor switch among them, which is performed by the operating system (*kernel*) through a mechanism called _**context switching**_.
+### **Threads**
+A *process* can contain multiple execution units called _**threads**_, they run in the *context* of the process, and they share the same code and global data.
