@@ -21,3 +21,15 @@ The operating system is a software that manages the interactions between the app
 A *process* is an operating system's abstraction of a _**running program**_. Multiple processes can run concurrently at the same system, and this can be done by having the processor switch among them, which is performed by the operating system (*kernel*) through a mechanism called _**context switching**_.
 ### **Threads**
 A *process* can contain multiple execution units called _**threads**_, they run in the *context* of the process, and they share the same code and global data.
+### **Virtual Memory**
+Virtual memory gives each *process* the illusion that it has exclusive use of the main memory.
+### **Files**
+A *file* is a sequence of bytes.
+### **Amdahl's law**
+The effectiveness of improving the performance of one part of a system. It states that effect of speeding up on part of a system on that overall system performance depends on both *how significant* this part was and *how much* it sped up.
+Tnew = (1 − α)Told + (αTold)/k
+Tnew = Told[(1 − α) + α/k]
+From this, we can compute the speedup S = Told/Tnew as
+S = 1 / [(1 − α) + α/k ]
+### **Concurrency Vs Parallelism**
+
